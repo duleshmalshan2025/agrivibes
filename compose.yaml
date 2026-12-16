@@ -11,7 +11,9 @@ services:
     env_file: .env
     environment:
       FIELDSAT_URL: http://fieldsat:8001/mcp
-      LANGFUSE_ENVIRONMENT: ${LANGFUSE_ENVIRONMENT:-production}  
+      LANGFUSE_ENVIRONMENT: ${LANGFUSE_ENVIRONMENT:-production}
+      CHAT_MODEL: ${CHAT_MODEL:-openai:gpt-6-luna}
+      JUDGE_MODEL: ${JUDGE_MODEL:-openai:gpt-6-luna}  
     ports:
       - "8000:8000"
     depends_on:
