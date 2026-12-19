@@ -1,5 +1,9 @@
 # AgriVibe Extension - Evaluation Report
 
+## Demo Video
+Watch the AgriVibe Case 2 & Case 3 live demo here: [AgriVibe Demo Video](https://www.youtube.com/watch?v=mRhSRsbEPcM)
+
+
 ## Automated & Golden Evals
 - Pytest suite: uv --directory backend run pytest -q (58 passed)
 - Golden dataset: backend/evals/golden.jsonl (expanded with Case 2 and Case 3 items; safety items tagged safety)
