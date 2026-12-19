@@ -1,5 +1,10 @@
 # AgriVibe
 
+
+## Demo Video
+Watch the AgriVibe Case 2 & Case 3 live demo here: [AgriVibe Demo Video](https://www.youtube.com/watch?v=mRhSRsbEPcM)
+
+
 ## Requirements
 
 - Python 3.12 and [uv](https://docs.astral.sh/uv/)
